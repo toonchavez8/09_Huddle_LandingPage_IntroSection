@@ -6,14 +6,30 @@ export const meta = { title: "Page Title" };
 
 export default function MainContent() {
 	return (
-		<main>
-			<h1>Build The Community Your Fans Will Love</h1>
-			<p>
-				Huddle re-imagines the way we build communities. You have a voice, but
-				so does your audience. Create connections with your users as you engage
-				in genuine discussion.
-			</p>
-			<button type="button">Register</button>
+		<main className=" flex flex-col items-center  justify-center gap-10 px-6  lg:flex-row lg:gap-14 lg:px-24 ">
+			<figure className="max-w-4xl w-full ">
+				<img
+					src="/images/illustration-mockups.svg"
+					alt="Illustration of mockups"
+					className="w-full h-auto"
+				/>
+			</figure>
+			<div className="flex flex-col text-white   gap-8 items-center lg:items-start  mb-40">
+				<h1 className="text-5xl max-w-140 font-bold  leading-20  tracking-wide">
+					Build The Community Your Fans Will Love
+				</h1>
+				<p className="text-left text-base prose text-white dark:prose-invert max-w-115 leading-7 ">
+					Huddle re-imagines the way we build communities. You have a voice, but
+					so does your audience. Create connections with your users as you
+					engage in genuine discussion.
+				</p>
+				<button
+					type="button"
+					className="p-4 bg-white text-violet rounded-full w-full max-w-64 text-[24px] poppins"
+				>
+					Register
+				</button>
+			</div>
 		</main>
 	);
 }

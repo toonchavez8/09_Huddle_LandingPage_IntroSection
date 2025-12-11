@@ -1,6 +1,8 @@
 ---
 import Footer from '../components/Footer';
 import MainContent from '../components/MainContent';
+import Header from '../components/Header';
+import Background from '../components/Background';
 import '../styles/global.css';
 ---
 
@@ -11,8 +13,10 @@ import '../styles/global.css';
     <link rel="icon" type="image/png" sizes="32x32" href="/images/favicon-32x32.png" />
     <title>Frontend Mentor | Huddle landing page with single introductory section</title>
   </head>
-  <body>
+  <body class="bg-violet isolate relative">
+    <Header />
     <MainContent />
     <Footer />
+    <Background />
   </body>
 </html>
